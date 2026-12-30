@@ -1,0 +1,11 @@
+Ingredient_or_Rule,Target_Market,Concentration_or_Threshold,Key_Compliance_Constraint,Buyer_Local_Filing,OEM_Factory_Documentation
+Kojic Acid,EU (Reg. 2024/996),Max 1.0%,Face & Hand products ONLY (Banned in body lotions/creams),CPNP + CPSR + EU RP,100k GMPC ISO 22716 COA/PIF Part A
+Retinol / Retinyl Acetate / Palmitate,EU (Reg. 2024/996),Max 0.3% RE (Face) / 0.05% RE (Body),Mandatory Vitamin A intake warning label required,CPNP + CPSR + EU RP,Airless pack + 45C stability data
+Alpha-Arbutin,EU (Reg. 2024/996),Max 2.0% (Face) / 0.5% (Body),Hydroquinone trace limit strictly controlled,CPNP + CPSR + EU RP,HPLC assay + COA per batch
+Salicylic Acid (BHA),EU / UK / ASEAN,Max 2.0% (Leave-on) / 3.0% (Rinse-off hair),Not for children under 3; anti-dandruff/acne claims trigger OTC in US,CPNP / SCPN / NPRA,pH 3.2-4.0 stability & PET
+D4 / D5 / D6 Cyclosiloxanes,EU (Reg. 2024/1328),< 0.1% w/w,Restricted in wash-off and leave-on cosmetics (phased 2026-2027),EU REACH / CPNP,Silicone-free base formulation
+UV Filters (Sunscreen SPF30-50+),United States (FDA),OTC Drug Monograph,Requires FDA Drug Listing & OTC facility rules; cosmetic claims cannot state SPF,US FDA OTC / MoCRA,MoCRA FEI 3038966060 (cosmetics); OTC requires dedicated pathway
+Fragrance Allergens (80+ expanded),EU (Reg. 2023/1545),>0.001% leave-on / >0.01% rinse-off,Mandatory individual INCI allergen disclosure on label,EU CPNP,IFRA Certificate + Allergen Breakdown
+Cosmetic Facility & Product Listing,United States (MoCRA),Mandatory Registration,Facility FEI + Product Listing + Adverse Event Contact (Note: FDA does NOT approve cosmetics),US FDA Cosmetics Direct,Factory FEI 3038966060 + GMP ISO 22716
+ASEAN Cosmetic Notification,Malaysia NPRA / Philippines FDA / Indonesia BPOM,ACD Annex II-VII,Local Notification Holder required; BPOM requires local importer & Halal compliance pathway,QUEST3+ / ePortal / BPOM,"ISO 22716, GMPC, CFS, Batch COA, TDS/MSDS"
+GCC Cosmetics Registration,Saudi SFDA (eCosma) / UAE Montaji,GSO 1943 / SASO,Arabic + English dual labeling; strict alcohol/pork-free compliance,SFDA eCosma / Dubai Montaji,"GMPC, ISO 22716, Halal (per scope), COA"

@@ -1,0 +1,23 @@
+{
+  "dataset_name": "Global Cosmetics OEM/ODM Packaging, Regulatory & MOQ Engineering Reference (2026)",
+  "publisher": "GZ Cosmetics Lab (Jiumei (Guangzhou) Biomedical Co., Ltd.)",
+  "website": "https://gzcosmeticslab.com",
+  "free_interactive_tools": {
+    "moq_fill_weight_cbm_calculator": "https://gzcosmeticslab.com/resources/skincare-cost-calculator",
+    "global_regulatory_compliance_matrix": "https://gzcosmeticslab.com/resources/cosmetics-regulatory-compliance-matrix",
+    "bottle_tube_size_chart_guide": "https://gzcosmeticslab.com/blog/cosmetic-bottle-tube-size-chart-ml-oz-neck-finish",
+    "moq_batch_cbm_guide": "https://gzcosmeticslab.com/blog/cosmetics-oem-moq-batch-weight-carton-cbm-lead-time-chart"
+  },
+  "certifications": {
+    "ISO_22716": "Intertek HBPCER20260352",
+    "GMPC": "Intertek HBPCER20260353",
+    "US_FDA_MoCRA_FEI": "3038966060 (Facility registration; FDA does not approve cosmetics)",
+    "China_Cosmetic_License": "粤妆20170085"
+  },
+  "license": "CC-BY-4.0",
+  "counts": {
+    "packaging_specs": 9,
+    "regulatory_rules": 10,
+    "moq_cbm_models": 10
+  }
+}
