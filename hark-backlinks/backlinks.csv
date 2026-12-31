@@ -1,13 +1,13 @@
 target_site,target_url,type,why_relevant,our_page_to_link,status,live_link_url,updated
 Europages,https://www.europages.co.uk/en/supplier-registration,directory,Account made but non-European companies cannot publish profile,https://gzcosmeticslab.com/markets/europe-uk,rejected,,2026-12-31
-go4WorldBusiness,https://www.go4worldbusiness.com/member/new,directory,Free exporter profile with buyer RFQs worldwide,https://gzcosmeticslab.com/services/private-label,todo,,2026-12-31
+go4WorldBusiness,https://www.go4worldbusiness.com/member/new,directory,Free exporter profile with buyer RFQs worldwide,https://gzcosmeticslab.com/services/private-label,in_progress,,2026-12-31
 Made-in-China.com,https://www.made-in-china.com/help/main,directory,Free showroom for Chinese manufacturers targeting overseas buyers,https://gzcosmeticslab.com/services/oem,todo,,2026-12-31
 Cosmeticator,https://cosmeticator.com/for-suppliers/,directory,Free claimable profile; forwards indie founder quote requests,https://gzcosmeticslab.com/services/private-label,in_progress,https://cosmeticator.com/supplier/gz-cosmetics-lab/,2026-12-31
 ChinaBest.shop,https://chinabest.shop/list-your-factory/,directory,Licence-verified China cosmetics factory directory; free listing,https://gzcosmeticslab.com/certifications,todo,,2026-12-31
 BeautySourcing,https://www.beautysourcing.com/faq,directory,China beauty supply marketplace tied to CBE trade shows,https://gzcosmeticslab.com/products,todo,,2026-12-31
-Beautetrade,https://beautetrade.com/,directory,Free seller account on global beauty B2B marketplace,https://gzcosmeticslab.com/products,todo,,2026-12-31
-BeautyNavigator,https://beautynavigator.com/register,directory,Free company listing under contract manufacturers private label,https://gzcosmeticslab.com,todo,,2026-12-31
-CosDNA,https://www.cosdna.com/eng/help/supplier.php,directory,High-traffic ingredient database with free supplier listings,https://gzcosmeticslab.com/products/skincare,todo,,2026-12-31
+Beautetrade,https://beautetrade.com/,directory,Free seller account on global beauty B2B marketplace,https://gzcosmeticslab.com/products,in_progress,https://www.beautetrade.com/suppliers/jiumei-guangzhou-biomedical-co-ltd-230739/,2026-12-31
+BeautyNavigator,https://beautynavigator.com/register,directory,Free company listing under contract manufacturers private label,https://gzcosmeticslab.com,in_progress,,2026-12-31
+CosDNA,https://www.cosdna.com/eng/help/supplier.php,directory,High-traffic ingredient database with free supplier listings,https://gzcosmeticslab.com/products/skincare,in_progress,,2026-12-31
 Kaggle,https://www.kaggle.com/docs/datasets,dataset,Republish MOQ/CBM CSV from GitHub repo with source link,https://gzcosmeticslab.com/blog/cosmetics-oem-moq-batch-weight-carton-cbm-lead-time-chart,live,https://www.kaggle.com/datasets/gzcosmeticslab/2026-cosmetics-oem-packaging-regulatory-and-moq,2026-12-31
 Hugging Face,https://huggingface.co/docs/hub/datasets-adding,dataset,Dataset card for restricted ingredients CSV cites source page,https://gzcosmeticslab.com/blog/banned-cosmetic-ingredients-eu,live,https://huggingface.co/datasets/gzcosmeticslab/cosmetics-oem-engineering-datasets,2026-12-31
 Zenodo,https://help.zenodo.org/docs/vcs/enable-repository,dataset,Archive GitHub release with DOI and related-identifier link,https://gzcosmeticslab.com/blog/cosmetic-bottle-tube-size-chart-ml-oz-neck-finish,live,https://zenodo.org/records/25785200,2026-12-31
