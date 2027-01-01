@@ -1,5 +1,5 @@
 # Request: Fix Hugging Face dataset viewer (DatasetGenerationCastError)
-status: open
+status: done
 for: antigravity
 needed_for: Hugging Face (https://huggingface.co/datasets/gzcosmeticslab/cosmetics-oem-engineering-datasets)
 
@@ -17,4 +17,5 @@ configs:
 Keep the gzcosmeticslab.com links in the card. Confirm the viewer renders.
 
 ## Result (filled by Antigravity)
-live_url:
+live_url: https://huggingface.co/datasets/gzcosmeticslab/cosmetics-oem-engineering-datasets
+notes: Added `configs:` block for all 3 CSV subsets (`packaging_size_neck_finish`, `restricted_ingredients_2026`, `moq_batch_weight_cbm`) to Hugging Face `README.md` YAML while preserving all gzcosmeticslab.com links; verified Dataset Preview renders all 3 subsets and table columns with zero errors on 2027-01-01.
